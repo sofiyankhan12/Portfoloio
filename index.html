@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sofiyan Khan - Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="custom-cursor" aria-hidden="true"></div>
+    <div id="custom-cursor-dot" aria-hidden="true"></div>
+
+    <div class="aurora" aria-hidden="true">
+      <div class="aurora-blob aurora-blob-1"></div>
+      <div class="aurora-blob aurora-blob-2"></div>
+      <div class="aurora-blob aurora-blob-3"></div>
+      <div class="aurora-blob aurora-blob-4"></div>
+      <div class="aurora-noise"></div>
+    </div>
+
+    <header class="topbar">
+      <div class="logo" id="logoHome">
+        SOFIYAN<span>.</span>
+      </div>
+      <nav class="topnav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="mobileMenu" aria-label="Menu" type="button" disabled></button>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="heroText">
+          <h1>
+            Building Digital Products That
+            <span class="text-gradient">Transform Ideas</span> Into Reality.
+          </h1>
+          <p>
+            Founder of SetupMyMenu • UI/UX Designer • Full Stack Developer • AI & Cloud Enthusiast
+          </p>
+          <div class="heroActions">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn glass" href="#contact">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="marquee" aria-hidden="true">
+          <div class="marqueeTrack">
+            <span>
+              REACT • NEXT.JS • TYPESCRIPT • TAILWIND CSS • NODE.JS • PYTHON • AWS • FIGMA • PROMPT ENGINEERING • THREE.JS • WEBGL •
+            </span>
+            <span>
+              REACT • NEXT.JS • TYPESCRIPT • TAILWIND CSS • NODE.JS • PYTHON • AWS • FIGMA • PROMPT ENGINEERING • THREE.JS • WEBGL •
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <h2 class="sectionTitle">About Me</h2>
+        <div class="grid2">
+          <div class="avatarWrap">
+            <div class="avatarGlow"></div>
+            <div class="glass-card avatar">
+              <div class="avatarCircle" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <div class="glass-card aboutCard">
+            <p>
+              I am a Computer Science student passionate about creating digital products. My interests span UI/UX Design, Product Development, AI, Cloud Computing, Robotics, and Entrepreneurship.
+            </p>
+            <p>
+              As the founder of SetupMyMenu, I've experienced firsthand what it takes to build a product from scratch, scale it, and deliver real value to users. I thrive at the intersection of design and engineering.
+            </p>
+            <div class="quote">
+              <p>
+                “I enjoy combining creativity with technology to design experiences that solve real-world problems.”
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <h2 class="sectionTitle">Skills & Expertise</h2>
+        <div class="skillsGrid" id="skillsGrid"></div>
+      </section>
+
+      <section id="projects" class="section">
+        <h2 class="sectionTitle">Featured Projects</h2>
+        <div class="projectsGrid" id="projectsGrid"></div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="contactGrid">
+          <div class="contactLeft">
+            <h2>
+              Let's build something <span class="text-gradient">extraordinary</span> together.
+            </h2>
+            <p>
+              Whether you have a project in mind, looking for a co-founder, or just want to chat about tech — my inbox is always open.
+            </p>
+
+            <div class="contactLinks">
+              <a class="contactMail" href="mailto:sofiyan@example.com">
+                <span class="iconBubble" aria-hidden="true">✉</span>
+                sofiyan@example.com
+              </a>
+              <div class="socialRow">
+                <a class="social" href="#" aria-label="GitHub">G</a>
+                <a class="social" href="#" aria-label="LinkedIn">in</a>
+                <a class="social" href="#" aria-label="Twitter">X</a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contactForm glass-card" id="contactForm">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="John Doe" required />
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="john@example.com" required />
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell me about your project..." required></textarea>
+            </div>
+
+            <button class="btn primary" id="sendBtn" type="submit">Send Message</button>
+            <div class="formStatus" id="formStatus" aria-live="polite"></div>
+          </form>
+        </div>
+      </section>
+
+      <footer class="footer">© <span id="year"></span> Sofiyan Khan</footer>
+    </main>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
+
